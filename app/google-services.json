@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "980642458360",
+    "project_id": "mdte-f64e5",
+    "storage_bucket": "mdte-f64e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980642458360:android:8f7310680aeb563cde690d",
+        "android_client_info": {
+          "package_name": "com.example.md"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUv9pstFGvLavp5xbEFAd5EwiVuU19wBM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
